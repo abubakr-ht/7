@@ -1,0 +1,168 @@
+* {
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0;
+}
+
+body {
+  min-height: 100vh;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  padding: 40px;
+}
+
+.part3 {
+  display: grid;
+  grid-template-columns: repeat(6, 1fr);
+  grid-template-rows: repeat(60, 1fr);
+  gap: 8px;
+  height: 500px;
+  width: 100%;
+  max-width: 1500px;
+}
+
+.item {
+  background-color: #ffd60a;
+  color: white;
+  font-family: sans-serif;
+  font-size: 16px;
+  display: flex;
+  justify-content: center;
+  padding-top: 8px;
+}
+
+.item1 {
+  grid-column: 1;
+  grid-row: 1 / 61;
+}
+
+.item2 {
+  grid-column: 2;
+  grid-row: 1 / 31;
+}
+
+.item3 {
+  grid-column: 2;
+  grid-row: 31 / 61;
+}
+
+.item4 {
+  grid-column: 3;
+  grid-row: 1 / 21;
+}
+
+.item5 {
+  grid-column: 3;
+  grid-row: 21 / 41;
+}
+
+.item6 {
+  grid-column: 3;
+  grid-row: 41 / 61;
+}
+
+.item7 {
+  grid-column: 4;
+  grid-row: 1 / 16;
+}
+
+.item8 {
+  grid-column: 4;
+  grid-row: 16 / 31;
+}
+
+.item9 {
+  grid-column: 4;
+  grid-row: 31 / 46;
+}
+
+.item10 {
+  grid-column: 4;
+  grid-row: 46 / 61;
+}
+
+.item11 {
+  grid-column: 5;
+  grid-row: 1 / 13;
+}
+
+.item12 {
+  grid-column: 5;
+  grid-row: 13 / 25;
+}
+
+.item13 {
+  grid-column: 5;
+  grid-row: 25 / 37;
+}
+
+.item14 {
+  grid-column: 5;
+  grid-row: 37 / 49;
+}
+
+.item15 {
+  grid-column: 5;
+  grid-row: 49 / 61;
+}
+
+.item16 {
+  grid-column: 6;
+  grid-row: 1 / 6;
+}
+
+.item17 {
+  grid-column: 6;
+  grid-row: 6 / 11;
+}
+
+.item18 {
+  grid-column: 6;
+  grid-row: 11 / 16;
+}
+
+.item19 {
+  grid-column: 6;
+  grid-row: 16 / 21;
+}
+
+.item20 {
+  grid-column: 6;
+  grid-row: 21 / 26;
+}
+
+.item21 {
+  grid-column: 6;
+  grid-row: 26 / 31;
+}
+
+.item22 {
+  grid-column: 6;
+  grid-row: 31 / 36;
+}
+
+.item23 {
+  grid-column: 6;
+  grid-row: 36 / 41;
+}
+
+.item24 {
+  grid-column: 6;
+  grid-row: 41 / 46;
+}
+
+.item25 {
+  grid-column: 6;
+  grid-row: 46 / 51;
+}
+
+.item26 {
+  grid-column: 6;
+  grid-row: 51 / 56;
+}
+
+.item27 {
+  grid-column: 6;
+  grid-row: 56 / 61;
+}
